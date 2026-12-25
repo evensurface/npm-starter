@@ -15,6 +15,9 @@ pnpm test
 pnpm build
 ```
 
+To smoke-test the published package layout locally, run `pnpm build`, then `pnpm run pack`, then
+`npm run test:package -- .artifacts/npm-starter-1.0.0.tgz` using the filename printed by the pack step.
+
 To publish a release, add a changeset with `pnpm changeset`, then run `pnpm version-packages` and `pnpm release` after the version bump has been committed.
 
 ## License

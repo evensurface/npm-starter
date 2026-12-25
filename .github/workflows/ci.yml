@@ -25,4 +25,5 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm build
-      - run: pnpm --filter npm-starter pack --pack-destination .artifacts
+      - run: pnpm run pack
+      - run: npm run test:package -- .artifacts/*.tgz

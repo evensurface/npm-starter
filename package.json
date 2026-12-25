@@ -12,9 +12,10 @@
     "dev": "turbo run dev",
     "format": "biome format --write .",
     "lint": "biome lint .",
-    "pack": "pnpm --filter npm-starter pack --pack-destination .artifacts",
+    "pack": "pnpm --dir packages/npm-starter pack --pack-destination ../../.artifacts",
     "release": "pnpm build && changeset publish",
     "test": "turbo run test",
+    "test:package": "node scripts/test-package.mjs",
     "typecheck": "turbo run typecheck",
     "version-packages": "changeset version"
   },
